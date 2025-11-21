@@ -33,7 +33,7 @@ async function fetchWeather() {
     const code = current.weathercode; // 天気コード
     
     // 画面に表示
-    iconElem.textContent = 'アイコン';
+    iconElem.textContent = '○';
     textElem.textContent = `天気コード: ${code}`;
     tempElem.textContent = `${temp}℃`;
 
